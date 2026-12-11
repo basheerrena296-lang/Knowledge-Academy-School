@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowledge Academy School</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #243047;
+      background: #f7f9fc;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #123b63;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    header h2 { color: #f5c65b; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 90px 20px;
+      color: white;
+      background: linear-gradient(120deg, #123b63, #267c91);
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p { font-size: 18px; }
+
+    .hero a {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 25px;
+      background: #f5c65b;
+      color: #123b63;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 55px 8%;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #123b63;
+      margin-bottom: 20px;
+      font-size: 30px;
+    }
+
+    .classes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .class-card {
+      background: white;
+      padding: 25px 10px;
+      border-radius: 12px;
+      box-shadow: 0 3px 14px #00000012;
+      font-weight: bold;
+      color: #123b63;
+    }
+
+    .about {
+      background: white;
+    }
+
+    footer {
+      background: #123b63;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media(max-width: 600px) {
+      header { justify-content: center; text-align: center; }
+      nav a { margin: 5px; display: inline-block; }
+      .hero h1 { font-size: 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Knowledge Academy</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#classes">Classes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <h1>Welcome to Knowledge Academy</h1>
+    <p>Learn Today, Lead Tomorrow</p>
+    <a href="#about">Discover Our School</a>
+  </div>
+
+  <section class="about" id="about">
+    <h2>About Our School</h2>
+    <p>
+      Knowledge Academy School is committed to
+      providing quality education and developing
+      confident, responsible and successful students.
+    </p>
+  </section>
+
+  <section id="classes">
+    <h2>Our Classes</h2>
+    <p>Explore our learning journey</p>
+
+    <div class="classes">
+      <div class="class-card">LKG</div>
+      <div class="class-card">UKG</div>
+      <div class="class-card">Grade 1</div>
+      <div class="class-card">Grade 2</div>
+      <div class="class-card">Grade 3</div>
+      <div class="class-card">Grade 4</div>
+      <div class="class-card">Grade 5</div>
+      <div class="class-card">Grade 6</div>
+      <div class="class-card">Grade 7</div>
+      <div class="class-card">Grade 8</div>
+      <div class="class-card">Grade 9</div>
+      <div class="class-card">Grade 10</div>
+      <div class="class-card">Grade 11</div>
+      <div class="class-card">Grade 12</div>
+    </div>
+  </section>
+
+  <section id="contact" class="about">
+    <h2>Contact Us</h2>
+    <p>Knowledge Academy School</p>
+    <p>For Admissions and Enquiries, Contact Our School.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Knowledge Academy School</p>
+    <p>Learning Today, Leading Tomorrow</p>
+  </footer>
+
+</body>
+</html>
